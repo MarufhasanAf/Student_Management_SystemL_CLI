@@ -1,0 +1,59 @@
+{
+    "students": [
+        {
+            "name": "Maruf Hasan",
+            "age": 22,
+            "address": "Kishoreganj",
+            "student_id": "S001",
+            "grades": {
+                "PY101": "A+",
+                "MTH101": "A",
+                "PHY101": "A"
+            },
+            "courses": [
+                "PY101",
+                "PHY101",
+                "MTH101"
+            ]
+        },
+        {
+            "name": "Sami",
+            "age": 23,
+            "address": "Dhaka",
+            "student_id": "S002",
+            "grades": {
+                "PHY101": "A+"
+            },
+            "courses": [
+                "PHY101"
+            ]
+        }
+    ],
+    "courses": [
+        {
+            "course_name": "Python",
+            "course_code": "PY101",
+            "instructor": "Abdullah Al Naim",
+            "students": [
+                "S001"
+            ]
+        },
+        {
+            "course_name": "Mathematics",
+            "course_code": "MTH101",
+            "instructor": "Rasel Ahmed",
+            "students": [
+                "S001"
+            ]
+        },
+        {
+            "course_name": "Physics",
+            "course_code": "PHY101",
+            "instructor": "Juwel Ahmmed",
+            "students": [
+                "S001",
+                "S002"
+            ]
+        }
+    ]
+}
